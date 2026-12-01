@@ -1,0 +1,16 @@
+# Build output
+/cms
+build/
+*.exe
+*.o
+*.obj
+
+# Files the program writes while it runs
+data/output/
+
+# Editors and OS files
+.vscode/
+.idea/
+.vs/
+.DS_Store
+Thumbs.db
