@@ -1,0 +1,6 @@
+# Demo instructor accounts: email password (one account per line)
+sara.khan@example.com sara123
+omar.farooq@example.com omar123
+nadia.hussain@example.com nadia123
+imran.qureshi@example.com imran123
+ayesha.siddiqui@example.com ayesha123

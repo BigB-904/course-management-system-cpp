@@ -1,0 +1,2 @@
+# Demo admin account: email password (one account per line)
+admin@example.com admin123

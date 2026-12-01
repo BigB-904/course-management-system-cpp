@@ -1,0 +1,7 @@
+# Demo student accounts: email password (one account per line)
+ali.raza@student.example.com ali123
+fatima.noor@student.example.com fatima123
+hamza.tariq@student.example.com hamza123
+zainab.akhtar@student.example.com zainab123
+usman.ghani@student.example.com usman123
+maryam.iqbal@student.example.com maryam123
