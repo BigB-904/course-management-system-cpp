@@ -6,7 +6,7 @@ A console app for an online learning platform, written as our **Object-Oriented 
 
 | Name | Roll number | GitHub |
 | --- | --- | --- |
-| BigB-904 | 23i-0595 | [@BigB-904](https://github.com/BigB-904) |
+| Muhammad Bilal | 23i-0595 | [@BigB-904](https://github.com/BigB-904) |
 | Tayyab Sulaiman | 23i-0542 | |
 
 ## What each role can do
